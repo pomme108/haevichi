@@ -1030,6 +1030,7 @@ footer {
         justify-content: space-between;
         color: var(--Neutral-900);
     }
+    
 
     .m-header .m-logo img {
         filter: invert();
