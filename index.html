@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>해비치 호텔&리조트 제주</title>
-<link rel="stylesheet" href="./css/fontello.css">
+    <link rel="stylesheet" href="./css/fontello.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css" />
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="./css/common.css">
@@ -23,13 +23,14 @@
                 <nav id="main-nav" aria-label="주요 메뉴">
                     <div class="m-header">
                         <button type="button" class="close-btn" aria-label="메뉴 닫기">
-                            <i aria-hidden="true" class="icon-cancel"></i>                      
+                            <i aria-hidden="true" class="icon-cancel"></i>
                         </button>
-                        <h1 class="m-logo"><a href="#"><img src="./images/Logo/Haevichi/White.png" alt="havichi logo"></a></h1>
+                        <h1 class="m-logo"><a href="#"><img src="./images/Logo/Haevichi/White.png"
+                                    alt="havichi logo"></a></h1>
                         <p class="re-right"><button class="btn btn-pri">예약하기</button></p>
                     </div>
-                    
-                    
+
+
                     <!-- <button type="button" class="close-btn" aria-label="메뉴 닫기">
                         <i aria-hidden="true" class="icon-cancel"></i>
                     </button> -->
@@ -190,11 +191,11 @@
                             <a href="#">멤버십</a>
                         </li>
                     </ul>
-                <div class="m-gnb-list">
-                    <li><a href="#"><img src="./images/Icon/person.svg" alt=""><span>로그인</span></a></li>
-                    <li><a href="#"><img src="./images/Icon/schedule.svg" alt=""><span>마이페이지</span></a></li>
-                    <li><a href="#"><img src="./images/Icon/calendar.svg" alt=""><span>예약조회</span></a></li>
-                </div>
+                    <div class="m-gnb-list">
+                        <li><a href="#"><img src="./images/Icon/person.svg" alt=""><span>로그인</span></a></li>
+                        <li><a href="#"><img src="./images/Icon/schedule.svg" alt=""><span>마이페이지</span></a></li>
+                        <li><a href="#"><img src="./images/Icon/calendar.svg" alt=""><span>예약조회</span></a></li>
+                    </div>
                 </nav>
             </div>
             <div class="header-right">
@@ -452,7 +453,7 @@
                 <ul class="room-tab-menu tab-menu">
                     <li class="active"><a href="#">Hotel</a> </li>
                     <li> <a href="#">Resort</a> </li>
-                </ul> 
+                </ul>
                 <!-- <div class="room-tabs">
                     <ul role="tablist" aira-label="객실 유형" class="room-tab-menu tab-menu">
                         <li role="presentation" class="active"></li>
@@ -1020,8 +1021,8 @@
         var swiper = new Swiper('.main-slider', {
             loop: true,
             autoplay: {
-            delay: 3000,
-            disableOnInteraction: false,
+                delay: 3000,
+                disableOnInteraction: false,
             },
             navigation: {
                 nextEl: '.swiper-button-next',
@@ -1029,36 +1030,31 @@
             },
         });
 
-         var swiper = new Swiper('.room-type-hotel,.room-type-resort', {
-        effect: 'fade',
-        navigation: {
-          nextEl: '.swiper-button-next',
-          prevEl: '.swiper-button-prev',
-        },        
-        fadeEffect: {
-            crossFade: true // 이전 슬라이드가 사라지지 않고 겹치는 문제 해결
-        },
-      });
+        var swiper = new Swiper('.room-type-hotel,.room-type-resort', {
+            effect: 'fade',
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            fadeEffect: {
+                crossFade: true // 이전 슬라이드가 사라지지 않고 겹치는 문제 해결
+            },
+        });
 
-              var swiper = new Swiper('.dining-list-wrap', {
+        var diningSwiper = new Swiper('.dining-list-wrap', {
             loop: true,
-        slidesPerView: 2.4,
-        spaceBetween: 24,
-        centeredSlides: true,
-        breakpoints:{
-            768:{
-                slidesPerView:24,
-                spaceBetween:16,
-                centeredSlides:true,
+            slidesPerView: 2.4,
+            spaceBetween: 12,
+            breakpoints: {
+                768: {
+                    spaceBetween: 16,
+                    centeredSlides: true,
+                },
+                1279: {
+                    spaceBetween: 24,
+                    centeredSlides: true,
+                },
             },
-            1279:{
-                slidesPerView:2.4,
-                spaceBetween:24,
-                centeredSlides:true,
-            },
-
-            },
-
         });
     </script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
